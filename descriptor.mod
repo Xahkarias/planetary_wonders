@@ -3,4 +3,4 @@ tags={
 	"Buildings"
 }
 name="PERSONAL Planetary Wonders"
-supported_version="v4.5.2"
+supported_version="v4.6.*"

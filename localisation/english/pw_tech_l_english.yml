@@ -601,7 +601,6 @@
     pw_tech_psionic_observatory: "Psionic Observatory"
     pw_tech_psionic_observatory_desc: "Wether we understand the effects of Zro or not, the power of the substance is undeniable."
 
-    mod_country_sr_zro_produces_mult: "Zro production"
     pw_tech_zro_refurbishing: "Zro Refurbishing"
     pw_tech_zro_refurbishing_desc: "After learning where zro comes from, refurbishing the substance when spent is the only way of maintaining its production."
 

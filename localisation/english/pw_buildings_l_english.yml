@@ -145,8 +145,6 @@
     pw_building_helios_tower_desc: "A hemisphere crater filled with a moving array of mirrors, all directing the energy from this star to a central generator tower, where it can be transformed to fit our purposes."
     pw_helios_tower_jobs_add_regular: "Provides §G+1§! £job_technician£ §Y$job_technician$§! job for each §Y$district_generator$§! on the planet."
     pw_helios_tower_jobs_add_gestalt: "Provides §G+1§! £job_technician_drone£ §Y$job_technician_drone$§! job for each §Y$district_generator$§! on the planet."
-    mod_country_resource_max_energy_add: "Energy Storage Capacity"
-    mod_planet_buildings_energy_upkeep_mult: "Energy Upkeep for Buildings"
 
     pw_helios_translucent_obelisk: "§MHelios Translucent Obelisk§!"
     pw_building_helios_translucent_obelisk: "Helios Translucent Obelisk"
@@ -159,7 +157,6 @@
     pw_demetrius_fields_jobs_add_regular: "Provides §G+1§! £job_farmer£ §Y$job_farmer$§! job for each §Y$district_farming$§! on the planet."
     pw_demetrius_fields_jobs_add_angler: "Provides §G+1§! £job_farmer£ §Y$job_angler$§! job and §G+1§! £job_farmer£ §Y$job_pearl_diver$§! job for every 2 §Y$district_farming$§! on the planet."
     pw_demetrius_fields_jobs_add_gestalt: "Provides §G+1§! £job_agri_drone£ §Y$job_agri_drone$§! job for each §Y$district_farming$§! on the planet."
-    mod_country_resource_max_food_add: "Food Storage Capacity"
 
     pw_demetrius_chemical_garden: "§MDemetrius Chemical Garden§!"
     pw_building_demetrius_chemical_garden: "Demetrius Chemical Garden"
@@ -181,7 +178,6 @@
     pw_industrial_hearth: "§MIndustrial Hearth§!"
     pw_building_industrial_hearth: "Industrial Hearth"
     pw_building_industrial_hearth_desc: "The central mesh of industrial facility, art station, design school and urbanism planner, built upon the $pw_mantle_crucible$ to enjoy its output. This multi-disciplinary factory employs a host of $job_artisan_plural$ and amplifies everything they produce."
-    mod_planet_artisans_unity_produces_add: "Artisans £unity£ §Y$unity$§! production"
 
     #Unity Buildings:
 
